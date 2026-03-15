@@ -51,6 +51,11 @@ app.get('/health', (req, res) => {
   res.json({ status: 'ok', env: env.NODE_ENV, timestamp: new Date().toISOString() })
 })
 
+// root route
+app.get('/', (req, res) => {
+  res.json({ success: true, message: 'Stanzra API is running'
+  })
+})
 // ─── API Routes ───────────────────────────────────────────────────────────────
 
 app.use('/api/auth', authRoutes)
