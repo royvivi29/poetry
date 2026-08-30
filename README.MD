@@ -229,7 +229,6 @@ npm run dev
 ```bash
 NODE_ENV=development
 PORT=5000
-MONGO_URI=mongodb+srv://username:password@cluster.mongodb.net/dbname
 JWT_SECRET=your_64_byte_hex_secret
 JWT_EXPIRES_IN=7d
 CLIENT_ORIGIN=http://localhost:3000
